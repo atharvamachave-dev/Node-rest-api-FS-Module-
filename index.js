@@ -13,6 +13,11 @@ app.use((req, res, next) => {
   next();
 });
 
+app.use((req, res, next) => {
+  console.log('Another middleware added for testing git push');
+  next();
+});
+
 //Routes
 app.get('/users', (req, res) => {
   const html = `
